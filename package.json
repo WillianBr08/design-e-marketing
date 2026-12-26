@@ -1,0 +1,14 @@
+{
+  "name": "design-e-marketing",
+  "version": "1.0.0",
+  "description": "Skill de design e marketing para o Claude Code, em português do Brasil",
+  "type": "module",
+  "bin": { "design-e-marketing": "bin/instalar.mjs" },
+  "files": ["bin", "skills"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/WillianBr08/design-e-marketing.git" },
+  "homepage": "https://github.com/WillianBr08/design-e-marketing#readme",
+  "keywords": ["claude-code", "skill", "design", "marketing", "pt-br"],
+  "private": true
+}
