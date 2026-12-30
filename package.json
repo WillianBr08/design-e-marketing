@@ -2,6 +2,7 @@
   "name": "design-e-marketing",
   "version": "1.0.0",
   "description": "Skill de design e marketing para o Claude Code, em português do Brasil",
+  "license": "MIT",
   "type": "module",
   "bin": { "design-e-marketing": "bin/instalar.mjs" },
   "files": ["bin", "skills"],

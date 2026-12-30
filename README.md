@@ -65,3 +65,7 @@ As regras do Brasil são um resumo de estudo de dezembro de 2026, não consultor
 ```bash
 npm test
 ```
+
+## Licença
+
+[MIT](LICENSE): pode usar, mudar e redistribuir, mantendo o aviso de autoria.
